@@ -1,11 +1,6 @@
-# HPGC-CBHIR
+# Interpretable cellular community representation for re-ranking content-based histopathological image retrieval.
 
-Interpretable cellular community representation for re-ranking content-based
-histopathological image retrieval.
-
-This repository contains the implementation and the per-query results of the
-experiments reported in the manuscript submitted to *Signal, Image and Video
-Processing* (Springer).
+This repository contains the implementation and the per-query results of the experiments reported in the manuscript submitted to *Signal, Image and Video Processing* (Springer).
 
 **Authors.** R. Jaafar, H. Yazid, F. Rossant, N. Essoukri Ben Amara
 (LATIS, ENISo, University of Sousse, Tunisia; LISITE, ISEP, Paris, France)
