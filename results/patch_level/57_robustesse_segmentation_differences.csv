@@ -1,0 +1,37 @@
+﻿protocole,de,vers,metrique,n_requetes,difference,IC95_bas,IC95_haut,significatif
+P1 même organe,Sans perturbation : bloc de composition,10 % de cellules supprimées : bloc de composition,P5,2505,-0.0019161676646706589,-0.007265469061876249,0.003275449101796397,False
+P1 même organe,Sans perturbation : PLIP re-classé,10 % de cellules supprimées : PLIP re-classé,P5,2505,-0.0007984031936127744,-0.00279441117764471,0.0012774451097804387,False
+P1 même organe,Sans perturbation : bloc de composition,20 % de cellules supprimées : bloc de composition,P5,2505,-0.00622754491017964,-0.013013972055888223,0.0003213572854291315,False
+P1 même organe,Sans perturbation : PLIP re-classé,20 % de cellules supprimées : PLIP re-classé,P5,2505,-0.0013572854291417167,-0.0036746506986027943,0.0010379241516966066,False
+P1 même organe,Sans perturbation : bloc de composition,30 % de cellules supprimées : bloc de composition,P5,2505,-0.004071856287425149,-0.011499001996007984,0.003433133732534929,False
+P1 même organe,Sans perturbation : PLIP re-classé,30 % de cellules supprimées : PLIP re-classé,P5,2505,-0.0011976047904191614,-0.0039121756487025955,0.0016766467065868261,False
+P1 même organe,Sans perturbation : bloc de composition,10 % de classes erronées : bloc de composition,P5,2505,-0.016287425149700597,-0.023872255489021953,-0.008463073852295411,True
+P1 même organe,Sans perturbation : PLIP re-classé,10 % de classes erronées : PLIP re-classé,P5,2505,-0.005988023952095809,-0.009500998003992015,-0.0027125748502994113,True
+P1 même organe,Sans perturbation : bloc de composition,20 % de classes erronées : bloc de composition,P5,2505,-0.028822355289421165,-0.037764471057884226,-0.020918163672654692,True
+P1 même organe,Sans perturbation : PLIP re-classé,20 % de classes erronées : PLIP re-classé,P5,2505,-0.005269461077844312,-0.00910179640718563,-0.0012774451097804396,True
+P1 même organe,Sans perturbation : bloc de composition,20 % supprimées + 10 % erronées : bloc de composition,P5,2505,-0.02187624750499002,-0.030179640718562873,-0.013652694610778443,True
+P1 même organe,Sans perturbation : PLIP re-classé,20 % supprimées + 10 % erronées : PLIP re-classé,P5,2505,-0.0038323353293413178,-0.007506986027944113,-0.0001596806387225553,True
+P2 composition graduée (vérité terrain),Sans perturbation : bloc de composition,10 % de cellules supprimées : bloc de composition,P5,2504,-0.0027955271565495198,-0.008626198083067093,0.003196884984025548,False
+P2 composition graduée (vérité terrain),Sans perturbation : PLIP re-classé,10 % de cellules supprimées : PLIP re-classé,P5,2504,-0.0010383386581469644,-0.0033546325878594245,0.0013598242811501495,False
+P2 composition graduée (vérité terrain),Sans perturbation : bloc de composition,20 % de cellules supprimées : bloc de composition,P5,2504,-0.0022364217252396155,-0.010143769968051117,0.005271565495207668,False
+P2 composition graduée (vérité terrain),Sans perturbation : PLIP re-classé,20 % de cellules supprimées : PLIP re-classé,P5,2504,-0.004313099041533546,-0.0075079872204472835,-0.0009584664536741213,True
+P2 composition graduée (vérité terrain),Sans perturbation : bloc de composition,30 % de cellules supprimées : bloc de composition,P5,2504,-0.004632587859424919,-0.013338658146964853,0.003913738019169329,False
+P2 composition graduée (vérité terrain),Sans perturbation : PLIP re-classé,30 % de cellules supprimées : PLIP re-classé,P5,2504,-0.004552715654952076,-0.008466453674121405,-0.0006389776357827482,True
+P2 composition graduée (vérité terrain),Sans perturbation : bloc de composition,10 % de classes erronées : bloc de composition,P5,2504,-0.027316293929712458,-0.035545127795527154,-0.018927715654952083,True
+P2 composition graduée (vérité terrain),Sans perturbation : PLIP re-classé,10 % de classes erronées : PLIP re-classé,P5,2504,-0.009824281150159743,-0.013897763578274758,-0.005990415335463258,True
+P2 composition graduée (vérité terrain),Sans perturbation : bloc de composition,20 % de classes erronées : bloc de composition,P5,2504,-0.04912140575079872,-0.059185303514376994,-0.03929712460063898,True
+P2 composition graduée (vérité terrain),Sans perturbation : PLIP re-classé,20 % de classes erronées : PLIP re-classé,P5,2504,-0.012939297124600638,-0.0179732428115016,-0.007987220447284343,True
+P2 composition graduée (vérité terrain),Sans perturbation : bloc de composition,20 % supprimées + 10 % erronées : bloc de composition,P5,2504,-0.031070287539936108,-0.04057507987220447,-0.02180311501597445,True
+P2 composition graduée (vérité terrain),Sans perturbation : PLIP re-classé,20 % supprimées + 10 % erronées : PLIP re-classé,P5,2504,-0.011421725239616614,-0.01597643769968051,-0.006869009584664536,True
+P3 classe dominante intra-organe (vérité terrain),Sans perturbation : bloc de composition,10 % de cellules supprimées : bloc de composition,P5,2499,0.0005602240896358545,-0.0038415366146458576,0.004881952781112446,False
+P3 classe dominante intra-organe (vérité terrain),Sans perturbation : PLIP re-classé,10 % de cellules supprimées : PLIP re-classé,P5,2499,-0.0005602240896358543,-0.002240896358543418,0.0012805122048819525,False
+P3 classe dominante intra-organe (vérité terrain),Sans perturbation : bloc de composition,20 % de cellules supprimées : bloc de composition,P5,2499,-0.003841536614645859,-0.009683873549419767,0.0022408963585434163,False
+P3 classe dominante intra-organe (vérité terrain),Sans perturbation : PLIP re-classé,20 % de cellules supprimées : PLIP re-classé,P5,2499,-0.002240896358543417,-0.004641856742697079,0.0001600640256102446,False
+P3 classe dominante intra-organe (vérité terrain),Sans perturbation : bloc de composition,30 % de cellules supprimées : bloc de composition,P5,2499,-0.009523809523809525,-0.01600640256102441,-0.0025610244097639063,True
+P3 classe dominante intra-organe (vérité terrain),Sans perturbation : PLIP re-classé,30 % de cellules supprimées : PLIP re-classé,P5,2499,-0.003681472589035614,-0.006802721088435374,-0.0008003201280512206,True
+P3 classe dominante intra-organe (vérité terrain),Sans perturbation : bloc de composition,10 % de classes erronées : bloc de composition,P5,2499,-0.02392957182873149,-0.031214485794317726,-0.016886754701880752,True
+P3 classe dominante intra-organe (vérité terrain),Sans perturbation : PLIP re-classé,10 % de classes erronées : PLIP re-classé,P5,2499,-0.005362144857943177,-0.008323329331732693,-0.0023209283713485395,True
+P3 classe dominante intra-organe (vérité terrain),Sans perturbation : bloc de composition,20 % de classes erronées : bloc de composition,P5,2499,-0.04057623049219688,-0.049301720688275305,-0.032250900360144066,True
+P3 classe dominante intra-organe (vérité terrain),Sans perturbation : PLIP re-classé,20 % de classes erronées : PLIP re-classé,P5,2499,-0.006002400960384153,-0.009605842336934773,-0.0024809923969587827,True
+P3 classe dominante intra-organe (vérité terrain),Sans perturbation : bloc de composition,20 % supprimées + 10 % erronées : bloc de composition,P5,2499,-0.03217286914765906,-0.04009803921568627,-0.02400960384153662,True
+P3 classe dominante intra-organe (vérité terrain),Sans perturbation : PLIP re-classé,20 % supprimées + 10 % erronées : PLIP re-classé,P5,2499,-0.007923169267707081,-0.01128451380552221,-0.0047218887555022,True

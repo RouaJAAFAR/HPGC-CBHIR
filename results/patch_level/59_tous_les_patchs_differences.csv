@@ -1,0 +1,25 @@
+﻿protocole,de,vers,metrique,n_requetes,difference,IC95_bas,IC95_haut,significatif
+P1 même organe,Image : ResNet-50 ImageNet,"ResNet-50 ImageNet re-classé (top 50, 0,5 image + 0,5 composition)",P5,2608,-0.001993865030674847,-0.0084375,0.0038362730061349587,False
+P1 même organe,Image : Yottixel-like (approximation),"Yottixel-like (approximation) re-classé (top 50, 0,5 image + 0,5 composition)",P5,2608,0.0061349693251533735,-3.512016853204573e-19,0.012039877300613497,False
+P1 même organe,Image : DINOv2 ViT-B/14,"DINOv2 ViT-B/14 re-classé (top 50, 0,5 image + 0,5 composition)",P5,2608,-0.0018404907975460118,-0.008358895705521471,0.004907975460122699,False
+P1 même organe,Image : PLIP,"PLIP re-classé (top 50, 0,5 image + 0,5 composition)",P5,2608,-0.03151840490797546,-0.036503067484662574,-0.0267638036809816,True
+P1 même organe,Image : ResNet-50 ImageNet,"ResNet-50 ImageNet re-classé (top 50, 0,5 image + 0,5 composition)",MAP,2608,1.8225920168170246e-05,-0.00033811575579879047,0.0003850710177691246,False
+P1 même organe,Image : Yottixel-like (approximation),"Yottixel-like (approximation) re-classé (top 50, 0,5 image + 0,5 composition)",MAP,2608,0.00017616433535707284,-0.00016042626356682215,0.0005229483471112453,False
+P1 même organe,Image : DINOv2 ViT-B/14,"DINOv2 ViT-B/14 re-classé (top 50, 0,5 image + 0,5 composition)",MAP,2608,9.970206702961447e-05,-0.00023319322432553637,0.0004318058228121219,False
+P1 même organe,Image : PLIP,"PLIP re-classé (top 50, 0,5 image + 0,5 composition)",MAP,2608,-0.0034195822042230495,-0.0038478945220188753,-0.0030119946745487025,True
+P2 composition graduée (vérité terrain),Image : ResNet-50 ImageNet,"ResNet-50 ImageNet re-classé (top 50, 0,5 image + 0,5 composition)",P5,2607,0.05454545454545454,0.04702723436900652,0.061605293440736474,True
+P2 composition graduée (vérité terrain),Image : Yottixel-like (approximation),"Yottixel-like (approximation) re-classé (top 50, 0,5 image + 0,5 composition)",P5,2607,0.05147679324894514,0.044035289604909864,0.05884158036056769,True
+P2 composition graduée (vérité terrain),Image : DINOv2 ViT-B/14,"DINOv2 ViT-B/14 re-classé (top 50, 0,5 image + 0,5 composition)",P5,2607,0.05140007671653241,0.04387993862677407,0.05892213271960106,True
+P2 composition graduée (vérité terrain),Image : PLIP,"PLIP re-classé (top 50, 0,5 image + 0,5 composition)",P5,2607,0.027080935941695434,0.02079018028385117,0.03375527426160337,True
+P2 composition graduée (vérité terrain),Image : ResNet-50 ImageNet,"ResNet-50 ImageNet re-classé (top 50, 0,5 image + 0,5 composition)",MAP,2607,0.0025969596120649727,0.0019252954651631689,0.0030627927917703814,True
+P2 composition graduée (vérité terrain),Image : Yottixel-like (approximation),"Yottixel-like (approximation) re-classé (top 50, 0,5 image + 0,5 composition)",MAP,2607,0.0027217085909563704,0.0024852695661757756,0.00297168550996116,True
+P2 composition graduée (vérité terrain),Image : DINOv2 ViT-B/14,"DINOv2 ViT-B/14 re-classé (top 50, 0,5 image + 0,5 composition)",MAP,2607,0.0028937338719886483,0.0026427032803280144,0.0031565420471836633,True
+P2 composition graduée (vérité terrain),Image : PLIP,"PLIP re-classé (top 50, 0,5 image + 0,5 composition)",MAP,2607,0.001776632378017772,0.0014794551302272784,0.00204972780763751,True
+P3 classe dominante intra-organe (vérité terrain),Image : ResNet-50 ImageNet,"ResNet-50 ImageNet re-classé (top 50, 0,5 image + 0,5 composition)",P5,2602,0.03151421983089931,0.025903151421983094,0.03720215219062259,True
+P3 classe dominante intra-organe (vérité terrain),Image : Yottixel-like (approximation),"Yottixel-like (approximation) re-classé (top 50, 0,5 image + 0,5 composition)",P5,2602,0.02997694081475788,0.024056495003843194,0.03620484242890084,True
+P3 classe dominante intra-organe (vérité terrain),Image : DINOv2 ViT-B/14,"DINOv2 ViT-B/14 re-classé (top 50, 0,5 image + 0,5 composition)",P5,2602,0.03089930822444274,0.02528631821675634,0.03643543428132205,True
+P3 classe dominante intra-organe (vérité terrain),Image : PLIP,"PLIP re-classé (top 50, 0,5 image + 0,5 composition)",P5,2602,0.019984627209838585,0.014757878554957728,0.02513451191391237,True
+P3 classe dominante intra-organe (vérité terrain),Image : ResNet-50 ImageNet,"ResNet-50 ImageNet re-classé (top 50, 0,5 image + 0,5 composition)",MAP,2602,0.004071572951018349,0.003415181929948496,0.004770267064422588,True
+P3 classe dominante intra-organe (vérité terrain),Image : Yottixel-like (approximation),"Yottixel-like (approximation) re-classé (top 50, 0,5 image + 0,5 composition)",MAP,2602,0.004385767871639494,0.0037875863289799036,0.004961154036617969,True
+P3 classe dominante intra-organe (vérité terrain),Image : DINOv2 ViT-B/14,"DINOv2 ViT-B/14 re-classé (top 50, 0,5 image + 0,5 composition)",MAP,2602,0.0029313239580377386,0.0024268935763416474,0.0034515680165395197,True
+P3 classe dominante intra-organe (vérité terrain),Image : PLIP,"PLIP re-classé (top 50, 0,5 image + 0,5 composition)",MAP,2602,0.0032717729656507187,0.0023851174921197377,0.004127201975278028,True

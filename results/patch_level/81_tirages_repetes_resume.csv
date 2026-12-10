@@ -1,0 +1,61 @@
+﻿protocole,methode,mean,std,min,max,gain_moyen,ecart_type,gain_min,gain_max,tirages_significatifs
+P1,Bloc de composition seul,0.114,0.006,0.108,0.125,,,,,
+P1,CONCH re-classé,0.526,0.009,0.504,0.539,,,,,
+P1,DINOv2 ViT-B/14 re-classé,0.372,0.008,0.358,0.385,,,,,
+P1,HPGC complet,0.113,0.005,0.101,0.122,,,,,
+P1,Image : CONCH,0.565,0.01,0.548,0.584,,,,,
+P1,Image : DINOv2 ViT-B/14,0.377,0.008,0.362,0.388,,,,,
+P1,Image : PLIP,0.614,0.008,0.596,0.625,,,,,
+P1,Image : ResNet-50 ImageNet,0.437,0.009,0.422,0.451,,,,,
+P1,Image : UNI,0.793,0.007,0.783,0.807,,,,,
+P1,Image : Yottixel-like,0.398,0.008,0.384,0.416,,,,,
+P1,PLIP re-classé,0.565,0.008,0.549,0.58,,,,,
+P1,ResNet-50 ImageNet re-classé,0.418,0.008,0.4,0.436,,,,,
+P1,UNI re-classé,0.711,0.006,0.701,0.72,,,,,
+P1,Yottixel-like re-classé,0.392,0.007,0.38,0.408,,,,,
+P2,Bloc de composition seul,0.532,0.01,0.514,0.556,,,,,
+P2,CONCH re-classé,0.707,0.01,0.687,0.725,,,,,
+P2,DINOv2 ViT-B/14 re-classé,0.663,0.01,0.644,0.679,,,,,
+P2,HPGC complet,0.531,0.011,0.515,0.553,,,,,
+P2,Image : CONCH,0.68,0.01,0.66,0.698,,,,,
+P2,Image : DINOv2 ViT-B/14,0.607,0.009,0.588,0.623,,,,,
+P2,Image : PLIP,0.649,0.011,0.629,0.671,,,,,
+P2,Image : ResNet-50 ImageNet,0.586,0.011,0.562,0.615,,,,,
+P2,Image : UNI,0.666,0.008,0.652,0.684,,,,,
+P2,Image : Yottixel-like,0.591,0.01,0.575,0.611,,,,,
+P2,PLIP re-classé,0.677,0.01,0.66,0.695,,,,,
+P2,ResNet-50 ImageNet re-classé,0.651,0.01,0.632,0.673,,,,,
+P2,UNI re-classé,0.7,0.01,0.679,0.719,,,,,
+P2,Yottixel-like re-classé,0.639,0.01,0.62,0.657,,,,,
+P3,Bloc de composition seul,0.688,0.012,0.667,0.705,,,,,
+P3,CONCH re-classé,0.776,0.009,0.761,0.796,,,,,
+P3,DINOv2 ViT-B/14 re-classé,0.72,0.009,0.697,0.733,,,,,
+P3,HPGC complet,0.682,0.014,0.654,0.7,,,,,
+P3,Image : CONCH,0.766,0.009,0.751,0.784,,,,,
+P3,Image : DINOv2 ViT-B/14,0.71,0.009,0.688,0.725,,,,,
+P3,Image : PLIP,0.741,0.008,0.727,0.764,,,,,
+P3,Image : ResNet-50 ImageNet,0.706,0.007,0.695,0.72,,,,,
+P3,Image : UNI,0.752,0.009,0.735,0.769,,,,,
+P3,Image : Yottixel-like,0.707,0.009,0.694,0.727,,,,,
+P3,PLIP re-classé,0.755,0.009,0.74,0.779,,,,,
+P3,ResNet-50 ImageNet re-classé,0.724,0.008,0.709,0.738,,,,,
+P3,UNI re-classé,0.765,0.008,0.755,0.783,,,,,
+P3,Yottixel-like re-classé,0.719,0.008,0.703,0.743,,,,,
+P1,gain du re-ranking : CONCH,,,,,-0.038,0.005,-0.046,-0.028,20
+P1,gain du re-ranking : DINOv2 ViT-B/14,,,,,-0.005,0.003,-0.011,0.001,1
+P1,gain du re-ranking : PLIP,,,,,-0.049,0.005,-0.059,-0.039,20
+P1,gain du re-ranking : ResNet-50 ImageNet,,,,,-0.019,0.005,-0.028,-0.009,19
+P1,gain du re-ranking : UNI,,,,,-0.081,0.005,-0.09,-0.073,20
+P1,gain du re-ranking : Yottixel-like,,,,,-0.006,0.005,-0.019,0.002,3
+P2,gain du re-ranking : CONCH,,,,,0.027,0.006,0.016,0.04,20
+P2,gain du re-ranking : DINOv2 ViT-B/14,,,,,0.057,0.007,0.041,0.069,20
+P2,gain du re-ranking : PLIP,,,,,0.028,0.006,0.017,0.037,20
+P2,gain du re-ranking : ResNet-50 ImageNet,,,,,0.065,0.006,0.056,0.079,20
+P2,gain du re-ranking : UNI,,,,,0.033,0.006,0.02,0.044,20
+P2,gain du re-ranking : Yottixel-like,,,,,0.048,0.006,0.037,0.058,20
+P3,gain du re-ranking : CONCH,,,,,0.01,0.004,0.002,0.015,16
+P3,gain du re-ranking : DINOv2 ViT-B/14,,,,,0.01,0.002,0.006,0.014,20
+P3,gain du re-ranking : PLIP,,,,,0.013,0.004,0.001,0.023,18
+P3,gain du re-ranking : ResNet-50 ImageNet,,,,,0.017,0.004,0.008,0.023,20
+P3,gain du re-ranking : UNI,,,,,0.014,0.005,0.004,0.022,17
+P3,gain du re-ranking : Yottixel-like,,,,,0.013,0.004,0.004,0.02,19

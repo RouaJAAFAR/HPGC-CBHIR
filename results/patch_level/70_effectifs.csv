@@ -1,0 +1,11 @@
+﻿effectif,valeur
+patchs du fold 3 tirés (TEST_PIDS),2722
+dont patchs avec au moins un noyau annoté,2608
+graphes valides (au moins 2 noeuds et une arête après réduction),2521
+graphes valides sans noyau annoté (exclus de l évaluation),7
+patchs annotés à graphe dégénéré (repli de la section E),94
+cas évalués (graphe valide et noyau annoté) = FM_PIDS,2505
+cas valides et annotés (= cas évalués + requêtes écartées),2514
+requêtes évaluées sous P1 même organe,2505
+requêtes évaluées sous P2 composition graduée (vérité terrain),2504
+requêtes évaluées sous P3 classe dominante intra-organe (vérité terrain),2499
